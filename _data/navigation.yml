@@ -11,3 +11,7 @@ main:
   - title: "Knowledge"
     url: /knowledge/
     analytics_id: knowledge
+
+  - title: "Writing"
+    url: /writing/
+    analytics_id: writing
