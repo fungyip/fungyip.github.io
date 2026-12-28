@@ -13,3 +13,5 @@ Articles on agentic AI, knowledge management and learning by building, published
   Turning long bus rides and podcast highlights into a learning pipeline.
 - [Learn AI by Building Your Own Agent: Hermes + Telegram in One Weekend](https://medium.com/@fung.yip/learn-ai-by-building-your-own-agent-hermes-telegram-in-one-weekend-a37f1ab2d9c8) · July 2026<br>
   Build a simple agent, then use it as your own AI tutor.
+- [Tight Timeline, No Extra Hands: AI Skills as a New Way of Working in Data Migration](https://medium.com/@fung.yip/tight-timeline-no-extra-hands-ai-skills-as-a-new-way-of-working-in-data-migration-e25fdcce0b13) · December 2026<br>
+  How reusable AI skills help small teams pass on know-how, cut rework and keep controls in place.
